@@ -2,6 +2,8 @@
 
 Criei esta extensão para o desafio GuardAI da DIO. Quero responder a duas perguntas com evidências verificáveis. A correção preserva o valor digitado? O que um alerta permite concluir? Para isso, separei revisão de correção e triagem de incidentes em duas skills, sem treinar um modelo.
 
+Usei o laboratório de detecção de ataques de credenciais como referência para criar cenários de triagem SOC. Analiso relatórios sintéticos offline, sem integração operacional nem chamadas de rede ao [laboratório complementar](https://github.com/Micel357/lab-de-deteccao-e-mitigacao-de-ataques-de-credenciais).
+
 ## Como usar
 
 Abra a pasta extraída no VS Code. No terminal integrado, a partir da raiz que contém [AGENTS.md](AGENTS.md), com o [Hermes](https://hermes-agent.nousresearch.com/docs/) já configurado e autorizado, execute:
@@ -21,7 +23,7 @@ Em uma sessão nova para cada caso, envie uma instrução da tabela. Use somente
 
 ## Antes e depois
 
-No [achado didático](skills/vulnerability-analysis/README.md), o nome era concatenado ao texto SQL. Na [correção](examples/consulta.py), passo o nome separadamente como parâmetro. Espero que `D'Ávila` retorne apenas o registro correspondente. No [exemplo SOC](skills/incident-analysis/README.md), parto de 12 falhas e chego a uma recomendação de conferir a contagem, sem declarar invasão.
+No [achado didático](skills/vulnerability-analysis/README.md), o nome era concatenado ao texto SQL. Na [correção](examples/consulta.py), passo o nome separadamente como parâmetro. No reteste em SQLite em memória, confirmei que `D'Ávila` retornou apenas o registro correspondente. No [exemplo SOC](skills/incident-analysis/README.md), parto de 12 falhas e chego a uma recomendação de conferir a contagem, sem declarar invasão.
 
 ## Arquitetura e integração opcional
 
