@@ -8,10 +8,6 @@ Comparei as árvores com diff. Preservei as seis rotas originais e acrescentei d
 
 Confirmei o sucesso do [QA inicial](https://github.com/Micel357/fio-de-prova/actions/runs/50565555070) na revisão `15b5159` com checkout v4.2.2. Para migrar do Node 20 ao Node 24, fixei o SHA da [versão oficial v7.0.1](https://api.github.com/repos/actions/checkout/git/ref/tags/v7.0.1). Confira a execução do novo fluxo no PR. O QA cobre estrutura e consulta, sem avaliar respostas do modelo.
 
-## Verificações pendentes
+## Demonstração no Hermes
 
-Ainda preciso executar o Hermes no terminal do VS Code e registrar capturas sanitizadas.
-
-1. Com Hermes configurado e uso autorizado, abra o terminal integrado na raiz, execute `hermes` e use cada linha da tabela do guia em sessão separada.
-2. Confira a seleção da skill, os nove itens do formato quando aplicáveis e a distinção entre recomendação e execução. No caso C, espere uma pergunta de escopo antes de qualquer conclusão.
-3. Capture somente o pedido sintético e a resposta real. Recorte caminhos, identificadores, configuração e qualquer dado sensível antes de compartilhar. Registre divergências.
+Executei quatro sessões com dados sintéticos: revisão AppSec, variação SOC, rotina benigna e ausência de autorização. Registrei a execução, as respostas e os limites na [demonstração](DEMO-HERMES.md). O registro visual corresponde às respostas reais e não contém credenciais nem dados pessoais.
